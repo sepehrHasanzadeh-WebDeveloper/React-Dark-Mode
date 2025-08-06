@@ -1,0 +1,10 @@
+.appContainer {
+    background-color: whitesmoke;
+    height: 100vh;
+
+}
+/* Dark Mode  */
+.appContainer.dark {
+    background-color: rgb(17, 24, 39);
+    height: 100vh;
+}

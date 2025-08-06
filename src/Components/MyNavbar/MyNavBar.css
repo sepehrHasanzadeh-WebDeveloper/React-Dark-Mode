@@ -1,0 +1,27 @@
+.navbar {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+   
+}
+.navbar .icon {
+    width: 60px;
+    height: 60px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    cursor: pointer;
+}
+/* dark mode */
+.navbar.dark {
+    background-color: rgb(32, 42, 56);
+  
+}
+.navbar.dark .icon {
+    color: rgb(158, 175, 201);
+    background-color: rgb(51, 60, 76);
+}
